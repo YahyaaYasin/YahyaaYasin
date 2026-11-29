@@ -23,7 +23,7 @@ Always down to talk about AI, cool projects, or literally anything interesting.
 
 **AI & Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,pandas,numpy" />
 
 **Software Development**
 
