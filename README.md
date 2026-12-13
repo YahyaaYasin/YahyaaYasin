@@ -7,7 +7,7 @@ Welcome to my GitHub (ik you're definitely not stalking me).
 ### WhoAmI ;)
 
 - CS + Applied Math @ University of Toronto
-- AI/ML Development Intern @ AMD
+- prev @ AMD, Freedom Mobile, WeTribe
 - Currently exploring deep learning and computer vision. Wanna LARP in Physical AI
 - Somehow convinced myself that studying math was a good idea
 
